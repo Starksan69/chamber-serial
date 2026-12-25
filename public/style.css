@@ -1,0 +1,17 @@
+:root { --bg:#f3f7f6; --ink:#12302c; --accent:#0b6e62; --card:#fff; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Segoe UI", system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+header { display:flex; gap:1rem; align-items:center; padding:.5rem 1rem; background:var(--accent); color:#fff; }
+header h1 { margin-right:auto; font-size:1.3rem; }
+main { max-width:34rem; margin:auto; padding:1rem; }
+form, #desk { display:grid; gap:.5rem; margin:1rem 0; }
+[hidden] { display:none !important; }
+label { display:block; margin:.5rem 0; }
+input, select, button { font:inherit; padding:.6rem; width:100%; border:1px solid #9bb5b0; border-radius:6px; }
+button { background:var(--accent); color:#fff; cursor:pointer; }
+header button { width:auto; }
+.board { background:var(--card); text-align:center; padding:1rem; border:3px solid var(--accent); }
+.board strong { display:block; font-size:6rem; line-height:1.1; }
+.screen header, .screen main > :not(.board) { display:none; }
+.screen .board { font-size:2rem; }
+.screen .board strong { font-size:40vmin; }

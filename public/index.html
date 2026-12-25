@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chamber Serial</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Chamber Serial</h1><span id="who"></span> <button id="logout" hidden>Log out</button></header>
+<main>
+  <p id="msg" role="status"></p>
+  <section id="auth" hidden>
+    <form id="login"><h2>Log in</h2>
+      <input name="email" type="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button>Log in</button></form>
+    <form id="register"><h2>Create account</h2>
+      <input name="name" placeholder="Full name" required maxlength="80">
+      <input name="email" type="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password (8+ characters)" required minlength="8">
+      <button>Create account</button></form>
+  </section>
+  <label>Doctor <select id="doctor"></select></label>
+  <label>Date <input id="date" type="date"></label>
+  <section class="board">Now serving <strong id="serving">–</strong></section>
+  <p id="mine"></p>
+  <form id="book" hidden>
+    <input name="name" id="walkin" placeholder="Walk-in patient name" maxlength="80">
+    <button>Book serial</button>
+  </form>
+  <section id="desk" hidden>
+    <button data-result="done">Call next</button>
+    <button data-result="absent">Mark absent and call next</button>
+    <ul id="queue"></ul>
+  </section>
+  <form id="add_doctor" hidden><h2>Add doctor</h2>
+    <input name="name" placeholder="Name" required>
+    <input name="specialty" placeholder="Specialty" required>
+    <input name="limit" type="number" min="1" value="30" required>
+    <button>Add doctor</button></form>
+  <p><a href="#screen">Waiting room screen</a></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
